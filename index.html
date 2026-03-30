@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Car Color Configurator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🚗 3D Car Color Configurator</h1>
+            <p class="subtitle">Rotate the view and customize your car's color</p>
+        </header>
+
+        <!-- 3D Canvas Container -->
+        <div class="canvas-container" id="canvas-container">
+            <!-- Three.js will render the canvas here -->
+        </div>
+
+        <!-- Color Picker Panel -->
+        <div class="controls-panel">
+            <h2>Customize Your Car</h2>
+
+            <div class="control-group">
+                <label for="color-picker">Car Color</label>
+                <div class="color-input-wrapper">
+                    <input type="color" id="color-picker" value="#e63946">
+                    <span class="color-value" id="color-value">#e63946</span>
+                </div>
+            </div>
+
+            <!-- Quick Color Presets -->
+            <div class="presets">
+                <span class="presets-label">Quick Colors:</span>
+                <button class="preset-btn" data-color="#e63946" style="background-color: #e63946;"></button>
+                <button class="preset-btn" data-color="#457b9d" style="background-color: #457b9d;"></button>
+                <button class="preset-btn" data-color="#2a9d8f" style="background-color: #2a9d8f;"></button>
+                <button class="preset-btn" data-color="#e9c46a" style="background-color: #e9c46a;"></button>
+                <button class="preset-btn" data-color="#264653" style="background-color: #264653;"></button>
+                <button class="preset-btn" data-color="#f4a261" style="background-color: #f4a261;"></button>
+                <button class="preset-btn" data-color="#ffffff" style="background-color: #ffffff;"></button>
+                <button class="preset-btn" data-color="#1a1a1a" style="background-color: #1a1a1a;"></button>
+            </div>
+
+            <!-- Instructions -->
+            <div class="instructions">
+                <h3>How to Use</h3>
+                <ul>
+                    <li>🖱️ <strong>Left Click + Drag:</strong> Rotate the view</li>
+                    <li>🖱️ <strong>Right Click + Drag:</strong> Pan the view</li>
+                    <li>🖱️ <strong>Scroll Wheel:</strong> Zoom in/out</li>
+                    <li>🎨 <strong>Color Picker:</strong> Change car color in real-time</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Three.js from CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- OrbitControls from CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <!-- Main App Script -->
+    <script src="app.js"></script>
+</body>
+</html>
